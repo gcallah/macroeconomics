@@ -127,6 +127,7 @@ def page(title, body, root="", body_class="", hero=None):
     <a href="{root}index.html#lectures">Lectures</a>
     <a href="{root}index.html#models">Models</a>
     <a href="{root}index.html#quizzes">Quizzes</a>
+    <a href="https://gcallah.github.io/">Gene Callahan</a>
   </span>
 </nav>
 {hero_html}
