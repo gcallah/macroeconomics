@@ -134,7 +134,7 @@ def page(title, body, root="", body_class="", hero=None):
 <main>
 {body}
 </main>
-<footer class="site-footer">{CREDIT}</footer>
+<footer class="site-footer">{CREDIT}<br>Related: <a href="https://gcallah.github.io/MacroModels/">Macroeconomic Models</a></footer>
 </body>
 </html>
 """
